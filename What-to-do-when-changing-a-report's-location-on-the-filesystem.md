@@ -1,0 +1,4 @@
+- Take note of the report's ID.  This is the filename of the report on the filesystem minus the .report extension.  Example: The report ID of "bib_records_created_by_operator.report" is "bib_records_created_by_operator"
+- Log into the mysql database and switch to the web-reports database by doing `use web_reports;`
+- Delete all the rows that reference the moved report using the report ID: `delete from main_report where report_id = "bib_records_created_by_operator";`
+- The side effect of this is that all users who have run that report will have the reference to it removed from their results page.  However, the benefit is that the entire results list is not deleted such as when using 'purgedb.sh'
