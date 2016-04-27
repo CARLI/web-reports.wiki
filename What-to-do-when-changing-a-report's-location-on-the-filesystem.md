@@ -5,7 +5,7 @@
 - The side effect of this is that all users who have run that report will have the reference to it removed from their results page.  However, the benefit is that the entire results list is not deleted such as when using 'purgedb.sh'
 
 
-####More complicated instructions, but should preserve the row in all the user's results lists who have run this query)
+####More complicated instructions, but should preserve the row in all the user's results lists who have run this query
 - Take note of the report ID like above.  Also, take note of the new section ID of the report.  The section ID is the new path and directory on the filesystem that the report now lives in separated by hyphens.  An example should suffice to explain how to get the section ID: to get the section ID of the report "bibliographic_or_mfhd_records_with_typos_at_beginning_of_URL.report" which lives in reports/local_catalog_maintenance/bibliographic_records/general, the section ID would be the directories in the path separated by a hyphen, not including the root "reports" directory.  So the section ID of "bibliographic_or_mfhd_records_with_typos_at_beginning_of_URL.report" is "local_catalog_maintenance-bibliographic_records-general".
 
 - With both the section_id and the report_id, go into the mysql database like in the simple instructions above.  Type "use web_reports;" then enter the following SQL `update main_report set section_id = 'local_catalog_maintenance-bibliographic_records-general' where report_id = 'bibliographic_or_mfhd_records_with_typos_at_beginning_of_URL';` replacing the section_id and report_id where necessary.
