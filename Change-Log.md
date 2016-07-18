@@ -1,0 +1,72 @@
+# Voyager Web Reports Beta Change Log
+
+Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
+
+**20160629**  
+Added new reports: #53, #60, #63  
+* Bib record 035 $a contains (XXXdb)nnnn
+* Find Holding and Item Data For All Duplicated Barcodes
+* Fines and Fees
+
+**20160623**  
+Added preference setting to toggle on/off the Recently Completed pane #75  
+Added new report: #85  
+* Bibs Without Indexed Titles  
+
+**20160620**  
+Added new report: #64  
+* Item Status “In Transit” for UB
+
+**20160617**  
+Added a column for the number of records in a record set in the list on the Results page #78  
+Added better visual icons to the Recently Completed pane #76  
+Added link to CSV download at top of HTML results pages #74  
+Added visual icon of cloud with arrow to CSV download link on Results page #71  
+Added ability to search for a report by keyword or title #29  
+Changed label "Results" to "View All Results” #77  
+Update Documentation page #72  
+Changed icon to close left reports list pane from back arrow to X and changed location #75  
+Added new reports:  #58, #83, #84  
+* Bib Record 035 $a Contains pbk may be ISBN
+* Bibliographic Record 035 $a Contains Double Slash may be LCCN
+* Call Slip Unfilled Requests
+* Collection Stat 6: Comprehensive Bib Record Count
+* Funds By Ledger Name
+* Identifying Bibs with Empty Index Entries
+* UB Stat 4b - Details by Pickup Location
+
+**20160526**  
+Released with 33 reports:  
+* Bib record 035 $a begins OCoLC but has invalid characters
+* Bib records created by Operator
+* Bibliographic Format Counts
+* Bibliographic or MFHD records with typos at beginning of URL
+* Bibliographic records with more than one item
+* Call Slip Information for a Specific Bib ID
+* Circulation Stat 7: Charges by Circ Happening Loc, Item Type, and Item Loc
+* Circulation Transactions by Patron Group and Item Type
+* Collection Stat 1: Comprehensive Item Count by Bib Format
+* Collection Stat 10: Items Lost Missing or Withdrawn
+* Collection Stat 7: Bibliographic Record Count by Language
+* Duplicate Item Barcodes
+* Duplicate Patron Barcode (All Statuses)
+* Expired Patron Records
+* Find “Error” Item Type Code
+* Find holding and item data for a given barcode
+* Fine and Fee Transactions
+* Fund Transactions - All
+* Item Count by Location and Type
+* Item records containing double quote
+* Item Records With Price Not Zero
+* Item Records With Price Not Zero and Charged
+* Items with no active barcode
+* List patrons with materials charged from other I-Share libraries
+* Missing Call Numbers in MFHDs with Items Attached
+* Patron Barcode Prefixes That Do Not Belong To Your Library
+* Patron Fines and Fees
+* Patron Fines and Fees – UB Stub Patrons
+* Patron Records With Data in SSN Field
+* Patrons with Overlapping Address Dates
+* Patrons with Paid Lost Items to Discharge
+* Titles within a call number range at a specific location
+* UB Call Slip Processing Statistics by Date Range  
