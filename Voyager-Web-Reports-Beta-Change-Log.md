@@ -1,5 +1,3 @@
-# Voyager Web Reports Beta Change Log
-
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
 **20160629**  
