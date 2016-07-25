@@ -1,5 +1,17 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20160725**  
+Added three newest I-Share libraries (BHC, MLS, SSC) to dropdown list #88  
+Removed report UB Stat 4b - Details by Pickup Location #90  
+Added new reports: #87  
+* No Fill Reasons for Callslips  
+* Circ Happening Locations Default Print Locations  
+* Location Limit Group Values  
+* Print Locations Global Settings  
+* Default Call Number Type and Item Type per Location Code  
+* Cataloging Policy Group Locations Missing Default Item Types  
+* Operators with Circ Privileges  
+
 **20160629**  
 Added new reports: #53, #60, #63  
 * Bib record 035 $a contains (XXXdb)nnnn
