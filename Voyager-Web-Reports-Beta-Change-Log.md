@@ -3,6 +3,7 @@ Numbers represent Issues in https://github.com/CARLI/web-reports/issues
 **20160725**  
 Added three newest I-Share libraries (BHC, MLS, SSC) to dropdown list #88  
 Removed report UB Stat 4b - Details by Pickup Location #90  
+Adjusted results to sort as case-insensitive
 Added new reports: #87  
 * No Fill Reasons for Callslips  
 * Circ Happening Locations Default Print Locations  
