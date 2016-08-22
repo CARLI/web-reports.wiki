@@ -10,7 +10,7 @@ Added new reports: #96
 * Bib Record 035 $a Begins ocolcocm but has more than 8 digits
 * Bib Record 035 $a has malformed OCoLC prefix 
 
-**20160810**
+**20160810**  
 Added scroll bar to the lefthand side bar displaying the list of reports #95
 
 **20160725**  
