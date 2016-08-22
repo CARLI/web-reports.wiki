@@ -1,5 +1,18 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20160811**
+Added new reports: #96
+* Individual Bibs with more than one OCLC Number
+* Bib Record 035 $a Lacks OCoLC Prefix
+* Bib Record 035 $a Lacks ocm or ocn Prefix
+* Bib Record 035 $a Begins ocmocm
+* Bib Record 035 $a Begins ocolcocm but lacks leading zeroes
+* Bib Record 035 $a Begins ocolcocm but has more than 8 digits
+* Bib Record 035 $a has malformed OCoLC prefix 
+
+**20160810**
+Added scroll bar to the lefthand side bar displaying the list of reports #95
+
 **20160725**  
 Added three newest I-Share libraries (BHC, MLS, SSC) to dropdown list #88  
 Removed report UB Stat 4b - Details by Pickup Location #90  
