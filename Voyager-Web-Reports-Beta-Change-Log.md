@@ -2,7 +2,8 @@ Numbers represent Issues in https://github.com/CARLI/web-reports/issues
 
 **20160902** 
 Added new reports: #51, #104  
-* Bibliographic Records Without MFHDs
+* Bibliographic Records Without MFHDs 
+* Bibliographic Records Without MFHDs (For libraries that use Acquisitions Client) 
 * Serial bib records without an ISSN 
 * Bib records with an ISSN but format is not for serials 
 * Unindexed Call Numbers 
