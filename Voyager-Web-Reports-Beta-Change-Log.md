@@ -1,5 +1,12 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20160902** 
+Added new reports: #51, #104  
+* Bibliographic Records Without MFHDs
+* Serial bib records without an ISSN 
+* Bib records with an ISSN but format is not for serials 
+* Unindexed Call Numbers 
+
 **20160811**
 Added new reports: #96
 * Individual Bibs with more than one OCLC Number
