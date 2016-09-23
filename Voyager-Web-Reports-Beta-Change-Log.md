@@ -1,6 +1,13 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
-**20160902** 
+**20160919**  
+Added a report list page to display all reports currently on the site at: https://web-reports.carli.illinois.edu/report-list  
+Fixed vertical centering of Search box in header in Firefox #100  
+
+**20160909**  
+Corrected sorting of Report titles in Local Catalog Maintenance >  Bibliographic > Control Numbers section
+
+**20160902**  
 Added new reports: #51, #104  
 * Bibliographic Records Without MFHDs 
 * Bibliographic Records Without MFHDs (For libraries that use Acquisitions Client) 
@@ -8,7 +15,7 @@ Added new reports: #51, #104
 * Bib records with an ISSN but format is not for serials 
 * Unindexed Call Numbers 
 
-**20160811**
+**20160811**  
 Added new reports: #96
 * Individual Bibs with more than one OCLC Number
 * Bib Record 035 $a Lacks OCoLC Prefix
