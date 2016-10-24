@@ -1,5 +1,12 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20161019**  
+Added new reports: #109  
+* List All Ledger IDs  
+* List All Location IDs  
+* List All Fund Codes and Names  
+* Acq Stat 1 Purchase Order Report  
+
 **20160919**  
 Added a report list page to display all reports currently on the site at: https://web-reports.carli.illinois.edu/report-list  
 Fixed vertical centering of Search box in header in Firefox #100  
