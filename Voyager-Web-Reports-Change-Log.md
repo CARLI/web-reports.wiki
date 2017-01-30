@@ -1,5 +1,12 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20170130**  
+Removed "Beta" status and label  
+Added new reports:  
+* Circulation Stat 1: Circulation By Item Location #113  
+* Circulation Stat 5: Comprehensive Circulation by Happening Location #91  
+* Circ Policy Definitions - Policies tab #116  
+
 **20161019**  
 Added new reports: #109  
 * List All Ledger IDs  
