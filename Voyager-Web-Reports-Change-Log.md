@@ -1,5 +1,19 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20170209***  
+Added new reports: #118
+* All E-Items On Reserve 
+* All Non-E-Items On Reserve 
+* Ampersands in Titles 
+* Authority Records Created By Operator 
+* Authority Records Updated By Operator 
+* Bib record 035 $a begins OCoLC but has no digits 
+* Circulation Renewals by Patron Group and Item Type 
+* Circulation Transactions by Patron Statistical Categories 
+* Collection Stat 2: Comprehensive MFHD Count 
+* Fine Rates By Item Type 
+* Unexpired patrons with hold mail email addresses 
+
 **20170130**  
 Removed "Beta" status and label  
 Added new reports:  
