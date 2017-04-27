@@ -1,5 +1,16 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20170424**  
+Added new reports: #102, #127  
+* Bib record without UT but 6xx field contains Translations into  
+* Bib record without UT but 700 field contains tr  
+* Bib record without UT but title contains transl  
+* Item Tracking  
+
+**20170410**  
+Added new report: #92  
+* Bib record 035 begins OCoLCocn but less than 9 digits 
+
 **20170209**  
 Added new reports: #118
 * All E-Items On Reserve 
