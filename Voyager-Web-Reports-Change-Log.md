@@ -11,6 +11,10 @@ Added new reports: #102, #127
 Added new report: #92  
 * Bib record 035 begins OCoLCocn but less than 9 digits 
 
+**20170227**  
+Added new report: #122  
+* Fine Rates By Item Type With Item Counts  
+
 **20170209**  
 Added new reports: #118
 * All E-Items On Reserve 
