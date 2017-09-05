@@ -1,5 +1,15 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20170702**  
+Added new reports: #133  
+* Bibliographic records with Particular Subject Heading Strings  
+* Cannot Delete Patron  
+* UB Requests – Service times for my patrons  
+
+**20170601**  
+Added new report: #128  
+* Changed the date/time output to a format more easily ingestible by Excel  
+
 **20170424**  
 Added new reports: #102, #127  
 * Bib record without UT but 6xx field contains Translations into  
