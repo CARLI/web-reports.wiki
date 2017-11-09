@@ -1,5 +1,23 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20171105**  
+Added new reports: #137  
+* Bib records of a specific format in a particular location  
+* Bib Records Updated By Operator  
+* Bib records with 008 DATE1 less than 4 chars  
+* Bib records with 008 DATE2 less than 4 chars  
+* Bib records with Lang code set to obsolete or invalid value  
+* Bib records with null 260c, for scores and sound recordings only  
+* Bibliographic record 010 $a contains ocm may be OCLC number  
+* Bibliographic record 010 $a contains pbk may be ISBN  
+* Bibliographic record 020 $a contains double slash may be LCCN  
+* Bibliographic record 020 $a contains ocm may be OCLC number  
+* Bibliographic record 022 $a not 8 digits  
+* Bibliographic record 035 $a contains DRA bib ID  
+* Bibliographic record 035 $a contains hyphen may be LCCN  
+* Bibliographic record 035 $a contains punctuation may be barcode  
+* Bibliographic records where 008 DATE1 does not equal 260c  
+
 **20170702**  
 Added new reports: #133  
 * Bibliographic records with Particular Subject Heading Strings  
