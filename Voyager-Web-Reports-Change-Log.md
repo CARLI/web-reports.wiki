@@ -1,5 +1,9 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20180216**  
+Added new report: #143  
+* Call Slip Pull List (Unprocessed Requests in Queue)  
+
 **20171105**  
 Added new reports: #137  
 * Bib records of a specific format in a particular location  
