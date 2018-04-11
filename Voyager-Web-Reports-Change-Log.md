@@ -1,5 +1,12 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20180410**  
+Added new reports: #138  
+* Bibliographic records with 260c beginning with letter EL  
+* Bibliographic records with 260c containing the letter EL  
+* Bibliographic Records with invalid or obsolete format coding  
+* Circulation Transactions by Library of Congress Classification  
+
 **20180216**  
 Added new report: #143  
 * Call Slip Pull List (Unprocessed Requests in Queue)  
