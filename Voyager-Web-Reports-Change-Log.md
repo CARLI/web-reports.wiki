@@ -1,5 +1,8 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20180412**  
+Four new I-Share libraries were enabled to use Voyager Web Reports
+
 **20180410**  
 Added new reports: #138  
 * Bibliographic records with 260c beginning with letter EL  
