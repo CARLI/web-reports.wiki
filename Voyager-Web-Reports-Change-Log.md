@@ -1,5 +1,13 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20180907**  
+Added new reports: #145, #147  
+* Bibliographic records with Lang code not common  
+* Bibliographic records with Lang code set to ‘und’  
+* Bibliographic records with Lang code set to ‘zxx’  
+* Bib Record 035$a begins OCoLCon but has less than 10 digits (OC6.K)  
+* Bib Record 035$a begins OCoLCocn but has more than 9 digits (OC6.L)  
+
 **20180412**  
 Four new I-Share libraries were enabled to use Voyager Web Reports
 
