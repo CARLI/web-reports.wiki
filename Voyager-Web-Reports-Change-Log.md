@@ -1,5 +1,10 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20181102**  
+Added new reports: #142, #146
+* Bib Record 035 $a contains second OCLC number  
+* Item Status - Missing  
+
 **20180907**  
 Added new reports: #145, #147  
 * Bibliographic records with Lang code not common  
