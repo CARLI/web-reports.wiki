@@ -1,5 +1,8 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20190116**  
+New I-Share library RVC enabled to use Web Reports  
+
 **20181102**  
 Added new reports: #142, #146
 * Bib Record 035 $a contains second OCLC number  
@@ -14,7 +17,7 @@ Added new reports: #145, #147
 * Bib Record 035$a begins OCoLCocn but has more than 9 digits (OC6.L)  
 
 **20180412**  
-Four new I-Share libraries were enabled to use Voyager Web Reports
+Four new I-Share libraries ALP, MHC, MBI, and SCJ were enabled to use Voyager Web Reports
 
 **20180410**  
 Added new reports: #138  
