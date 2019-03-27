@@ -1,5 +1,12 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20190315**  
+Corrected notes on Bib Records of a Specific Format in a Particular Location report #144  
+Added new reports: #142  
+* Bib Record 035$a begins OCoLCon but has less than 10 digits (OC6.K)  
+* Bib Record 035$a begins OCoLCocn but has more than 9 digits (OC6.L)  
+
+ 
 **20190116**  
 New I-Share library RVC enabled to use Web Reports  
 
