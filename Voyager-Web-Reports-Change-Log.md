@@ -1,5 +1,13 @@
 Numbers represent Issues in https://github.com/CARLI/web-reports/issues 
 
+**20190513**  
+Adjusted Find "Error" Item Type Code report to also find "Review" #149  
+Added new reports: #103, #159, #151   
+* Find 020's with multiple $a's  
+* Duplicate OCLC#s Main Query  
+* Item Records with data in the Spine Label field  
+* MFHDs that are suppressed from OPAC with Items attached  
+
 **20190315**  
 Corrected notes on Bib Records of a Specific Format in a Particular Location report #144  
 Added new reports: #142  
